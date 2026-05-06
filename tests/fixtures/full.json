@@ -1,0 +1,119 @@
+{
+  "format": 1,
+  "preferences": {
+    "crash_report_type": {
+      "type": "string",
+      "value": "default"
+    },
+    "display_criteria": {
+      "type": "string",
+      "value": "warning"
+    },
+    "dont_accept_gzip": {
+      "type": "boolean",
+      "value": false
+    },
+    "http_retryCount": {
+      "type": "string",
+      "value": "1"
+    },
+    "http_retrySleep": {
+      "type": "string",
+      "value": "5"
+    },
+    "http_timeout": {
+      "type": "string",
+      "value": "20"
+    },
+    "icon_theme": {
+      "type": "string",
+      "value": "_bnw"
+    },
+    "notification_criteria": {
+      "type": "string",
+      "value": "critical"
+    },
+    "notification_method": {
+      "type": "string",
+      "value": "sound"
+    },
+    "notification_priority": {
+      "type": "string",
+      "value": "high"
+    },
+    "pref_format": {
+      "type": "integer",
+      "value": 3
+    },
+    "show_refresh_icon": {
+      "type": "boolean",
+      "value": true
+    },
+    "swipe_action_left": {
+      "type": "string",
+      "value": "ack"
+    },
+    "swipe_action_right": {
+      "type": "string",
+      "value": "recheck"
+    },
+    "theme": {
+      "type": "string",
+      "value": "Material"
+    },
+    "unicode_label": {
+      "type": "string",
+      "value": "café — λόγος"
+    },
+    "useMutliThreadedUpdate": {
+      "type": "boolean",
+      "value": true
+    },
+    "welcome_dialog": {
+      "type": "integer",
+      "value": 213
+    },
+    "widget_fontAdj": {
+      "type": "string",
+      "value": "0"
+    }
+  },
+  "servers": [
+    {
+      "id": "nag-primary",
+      "url": "https://192.0.2.10/cgi-bin/",
+      "username": "admin",
+      "type": 0,
+      "enabled": true,
+      "insecurecert": true,
+      "quickauth": false,
+      "password": null
+    },
+    {
+      "id": "nag-secondary",
+      "url": "https://192.0.2.20/cgi-bin/",
+      "username": "operator",
+      "password": "EXAMPLE-not-a-real-password/+=",
+      "type": 0,
+      "enabled": true,
+      "insecurecert": false,
+      "quickauth": true
+    },
+    {
+      "id": "nag-tertiary",
+      "name": "DMZ display name",
+      "url": "https://monitoring.example.com/cgi-bin/",
+      "username": "ro-user",
+      "type": 1,
+      "enabled": false,
+      "insecurecert": true,
+      "quickauth": false,
+      "password": null
+    }
+  ],
+  "orphan_servers": [
+    "decommissioned-host",
+    "old server with spaces",
+    "renamed-old-id"
+  ]
+}

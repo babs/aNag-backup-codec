@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "preferences": {
+    "http_timeout": {
+      "type": "string",
+      "value": "20"
+    },
+    "pref_format": {
+      "type": "integer",
+      "value": 3
+    },
+    "show_refresh_icon": {
+      "type": "boolean",
+      "value": true
+    },
+    "theme": {
+      "type": "string",
+      "value": "Material"
+    }
+  },
+  "servers": [
+    {
+      "id": "nag-primary",
+      "url": "https://192.0.2.10/cgi-bin/",
+      "username": "admin",
+      "type": 0,
+      "enabled": true,
+      "insecurecert": true,
+      "quickauth": false,
+      "password": null
+    }
+  ]
+}
